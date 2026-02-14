@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>SimpleSSH</title>
+  <meta name="description" content="A modern, secure SSH client built with Wails, Vue 3 and Go" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .dark body,
+    .dark html {
+      background: hsl(240 10% 3.9%);
+      color: hsl(0 0% 98%);
+    }
+
+    html:not(.dark) body,
+    html:not(.dark) {
+      background: hsl(0 0% 100%);
+      color: hsl(240 10% 3.9%);
+    }
+
+    #app {
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app"></div>
+  <script src="./src/main.js" type="module"></script>
+</body>
+
+</html>
